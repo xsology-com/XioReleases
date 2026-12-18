@@ -1,12 +1,12 @@
 <div align="center">
-<img src="./images/Xio_Icon.png" alt="Xio Icon" width="140">
-<h1>Xio</h1>
+<a href="https://xsology.com/xio"><img src="./images/Xio_Icon.png" alt="Xio Icon" width="140"></a><br/>
 <a href="https://xsology.com/xio">Homepage</a> |
 <a href="https://xsology.com/xio/docs">Documentation</a> |
 <a href="#">App Store</a> |
 <a href="https://github.com/xsology-com/XioReleases/releases/latest/Xio.dmg">Latest Release</a>
 </div>
 
+# Xio
 A minimalist, keyboard-driven image viewer for macOS.
 
 Fast and responsive, with a streamlined interface that lets you focus on your images. Built natively for Apple Silicon, Xio is designed to be unobtrusive and feel immediate.
