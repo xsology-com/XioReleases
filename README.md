@@ -2,8 +2,8 @@
 <a href="https://xsology.com/xio"><img src="./images/Xio_Icon.png" alt="Xio Icon" width="140"></a><br/>
 <a href="https://xsology.com/xio">Homepage</a> |
 <a href="https://xsology.com/xio/docs">Documentation</a> |
-<a href="#">App Store</a> |
-<a href="https://github.com/xsology-com/XioReleases/releases/latest/Xio.dmg">Latest Release</a>
+App Store (coming soon) |
+<a href="https://github.com/xsology-com/XioReleases/releases/latest/download/Xio.dmg">Latest Release</a>
 </div>
 
 # Xio
